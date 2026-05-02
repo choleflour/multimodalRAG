@@ -1,0 +1,31 @@
+python-dotenv
+
+# LangChain
+langchain
+langchain-core
+langchain-classic
+langchain-community
+langchain-google-genai
+langchain-groq
+langchain-chroma
+
+# Vectorstore
+chromadb
+
+# PDF extraction
+# Requires system dependencies installed via Homebrew before pip install:
+#   brew install tesseract    # OCR engine (hi_res strategy)
+#   brew install poppler      # PDF-to-image conversion
+#   brew install libmagic     # file type detection (python-magic)
+#
+# If Homebrew can't reach ghcr.io (network issue), try:
+#   brew install tesseract --build-from-source
+# Or via conda:
+#   conda install -c conda-forge tesseract poppler libmagic
+unstructured[pdf,image]
+
+# Google Generative AI
+google-generativeai
+
+# PDF annotation
+pymupdf
